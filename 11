@@ -1,112 +1,19 @@
-"feign.RetryableException: Read timed out executing POST http://zfs-interface-internal/sendNotificationMessage/sendEmailByEmailAddr
-	at feign.FeignException.errorExecuting(FeignException.java:277)
-	at feign.SynchronousMethodHandler.executeAndDecode(SynchronousMethodHandler.java:112)
-	at feign.SynchronousMethodHandler.invoke(SynchronousMethodHandler.java:72)
-	at com.alibaba.cloud.sentinel.feign.SentinelInvocationHandler.invoke(SentinelInvocationHandler.java:109)
-	at jdk.proxy3/jdk.proxy3.$Proxy324.sendEmailByEmailAddr(Unknown Source)
-	at jdk.internal.reflect.GeneratedMethodAccessor387.invoke(Unknown Source)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:344)
-	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:198)
-	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
-	at org.springframework.aop.framework.adapter.MethodBeforeAdviceInterceptor.invoke(MethodBeforeAdviceInterceptor.java:58)
-	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:175)
-	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
-	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
-	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:241)
-	at jdk.proxy3/jdk.proxy3.$Proxy325.sendEmailByEmailAddr(Unknown Source)
-	at cn.ztessc.service.msg.FailedMsgService.checkFailedMsgByTimer(FailedMsgService.java:75)
-	at cn.ztessc.service.msg.FailedMsgService$$FastClassBySpringCGLIB$$7daed0a.invoke(<generated>)
-	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
-	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:792)
-	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
-	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:762)
-	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:89)
-	at cn.ztessc.data.author.DataAuthorTraceAspect.trace(DataAuthorTraceAspect.java:60)
-	at jdk.internal.reflect.GeneratedMethodAccessor257.invoke(Unknown Source)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:634)
-	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:624)
-	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:72)
-	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
-	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:762)
-	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
-	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
-	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:762)
-	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:707)
-	at cn.ztessc.service.msg.FailedMsgService$$EnhancerBySpringCGLIB$$5754d1ed.checkFailedMsgByTimer(<generated>)
-	at cn.ztessc.service.msg.JobCenter.alertMqFailedMsg(JobCenter.java:51)
-	at cn.ztessc.service.msg.JobCenter$$FastClassBySpringCGLIB$$bce49799.invoke(<generated>)
-	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
-	at org.springframework.aop.framework.CglibAopProxy.invokeMethod(CglibAopProxy.java:386)
-	at org.springframework.aop.framework.CglibAopProxy.access$000(CglibAopProxy.java:85)
-	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:703)
-	at cn.ztessc.service.msg.JobCenter$$EnhancerBySpringCGLIB$$f466833d.alertMqFailedMsg(<generated>)
-	at jdk.internal.reflect.GeneratedMethodAccessor386.invoke(Unknown Source)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.springframework.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:282)
-	at cn.ztessc.common.utils.common.ServiceUtils.invokeMethod(ServiceUtils.java:65)
-	at cn.ztessc.common.service.job.JobService.executeJob(JobService.java:112)
-	at cn.ztessc.common.service.job.JobService$$FastClassBySpringCGLIB$$187f6cd2.invoke(<generated>)
-	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
-	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:792)
-	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
-	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:762)
-	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:89)
-	at cn.ztessc.data.author.DataAuthorTraceAspect.trace(DataAuthorTraceAspect.java:60)
-	at jdk.internal.reflect.GeneratedMethodAccessor257.invoke(Unknown Source)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:634)
-	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:624)
-	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:72)
-	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
-	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:762)
-	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
-	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
-	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:762)
-	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:707)
-	at cn.ztessc.common.service.job.JobService$$EnhancerBySpringCGLIB$$e82c95f7.executeJob(<generated>)
-	at cn.ztessc.common.controller.job.JobController.lambda$asyncExecuteJob$0(JobController.java:83)
-	at cn.ztessc.syslog.aspect.LogThreadPoolAddTraceIdAspect$AddTraceIdRunnable.run(LogThreadPoolAddTraceIdAspect.java:131)
-	at cn.ztessc.common.discovery.EasyDevThreadPoolAddRegionAspect$AddRequestUserInfoRunnable.run(EasyDevThreadPoolAddRegionAspect.java:128)
-	at cn.ztessc.data.author.ThreadPoolAddRequstUserAspect$AddRequestUserInfoRunnable.run(ThreadPoolAddRequstUserAspect.java:141)
-	at cn.ztessc.common.config.TaskThreadPoolAddServletRequestAspect$AddRequestInfoRunnable.run(TaskThreadPoolAddServletRequestAspect.java:134)
-	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
-	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
-	at java.base/java.lang.Thread.run(Thread.java:840)
-Caused by: java.net.SocketTimeoutException: Read timed out
-	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:288)
-	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:314)
-	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:355)
-	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:808)
-	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:966)
-	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
-	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
-	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
-	at java.base/sun.net.www.http.HttpClient.parseHTTPHeader(HttpClient.java:826)
-	at java.base/sun.net.www.http.HttpClient.parseHTTP(HttpClient.java:761)
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1688)
-	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1589)
-	at java.base/java.net.HttpURLConnection.getResponseCode(HttpURLConnection.java:529)
-	at feign.Client$Default.convertResponse(Client.java:110)
-	at feign.Client$Default.$sw$original$execute$ipmmv92(Client.java:106)
-	at feign.Client$Default.$sw$original$execute$ipmmv92$accessor$$sw$50vres2(Client.java)
-	at feign.Client$Default$$sw$auxiliary$jqe4v72.call(Unknown Source)
-	at org.apache.skywalking.apm.agent.core.plugin.interceptor.enhance.InstMethodsInter.intercept(InstMethodsInter.java:86)
-	at feign.Client$Default.execute(Client.java)
-	at org.springframework.cloud.openfeign.loadbalancer.LoadBalancerUtils.executeWithLoadBalancerLifecycleProcessing(LoadBalancerUtils.java:57)
-	at org.springframework.cloud.openfeign.loadbalancer.RetryableFeignBlockingLoadBalancerClient.lambda$execute$2(RetryableFeignBlockingLoadBalancerClient.java:169)
-	at org.springframework.retry.support.RetryTemplate.doExecute(RetryTemplate.java:329)
-	at org.springframework.retry.support.RetryTemplate.execute(RetryTemplate.java:225)
-	at org.springframework.cloud.openfeign.loadbalancer.RetryableFeignBlockingLoadBalancerClient.execute(RetryableFeignBlockingLoadBalancerClient.java:115)
-	at feign.SynchronousMethodHandler.executeAndDecode(SynchronousMethodHandler.java:102)
-	... 77 common frames omitted
-"
-
-
-
-
+{
+  "mcp-server-tapd": {
+    "type": "stdio",
+    "command": "uvx",
+    "args": [
+      "--python",
+      "3.13",
+      "mcp-server-tapd"
+    ],
+    "env": {
+      "TAPD_ACCESS_TOKEN": "xxxxxxxxxxxxxx",
+      "TAPD_API_USER": "",
+      "TAPD_API_PASSWORD": "",
+      "TAPD_API_BASE_URL": "https://api.tapd.cn",
+      "TAPD_BASE_URL": "https://www.tapd.cn",
+      "BOT_URL": ""
+    }
+  }
+}
